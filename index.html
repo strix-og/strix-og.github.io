@@ -23,7 +23,7 @@
     .hero{padding:62px 0 70px;display:grid;grid-template-columns:1fr 1.04fr;gap:65px;align-items:center}.hero h1{margin-top:20px}.hero h1 em{font-weight:400;color:var(--deep)}.hero p{font-size:1.16rem;max-width:490px;margin-top:27px}.hero .btn{margin-top:29px}.hero-figure{margin:0;position:relative}.hero-figure img{display:block;width:100%;aspect-ratio:4/4.15;object-fit:cover;object-position:center;border-radius:4px;background:#e4d7f4}.hero-figure figcaption{font-size:.83rem;color:var(--muted);padding:10px 0 0;text-align:right}
     .about{background:#eee8f5;padding:88px 0}.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:74px;align-items:start}.about h2{margin-top:12px;max-width:620px}.about-copy{max-width:550px}.about-copy p{font-size:1.06rem;margin:0 0 17px;color:#4f455a}.about-copy p:last-child{margin-bottom:0}
     .story{padding:100px 0;display:grid;grid-template-columns:.94fr 1fr;gap:80px;align-items:center}.story-image{margin:0}.story-image img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px;background:var(--lilac)}.story-image figcaption{font-size:.84rem;color:var(--muted);margin-top:10px}.story h2{margin-top:12px;max-width:620px}.story p{font-size:1.06rem;margin-top:20px;max-width:500px}.story .btn{margin-top:25px}
-    .foot{border-top:1px solid var(--line);padding:32px 0;display:flex;justify-content:space-between;gap:24px;align-items:center;font-size:.89rem;color:var(--muted)}.foot .brand{color:var(--ink);font-size:1.6rem}.foot small{font-size:.85rem}
+    .foot{border-top:1px solid var(--line);padding:32px 0;display:flex;justify-content:space-between;gap:24px;align-items:center;font-size:.89rem;color:var(--muted);flex-wrap:wrap}.foot .brand{color:var(--ink);font-size:1.6rem}.foot small{font-size:.85rem}
     @media(max-width:1050px){.shell{width:calc(100% - 64px)}.hero{gap:34px}.about-inner,.story{gap:40px}.hero h1{font-size:clamp(3.6rem,8vw,7rem)}}
     @media(max-width:760px){.shell{width:calc(100% - 36px)}.nav{height:70px;gap:12px}.nav>.btn{display:none}.menu{display:block}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:20px 18px;flex-direction:column;align-items:flex-start;gap:18px}.navlinks.open{display:flex}.hero{padding:43px 0 35px;grid-template-columns:1fr;gap:29px}.hero h1{font-size:clamp(3.7rem,12.8vw,6rem)}.hero p{font-size:1.05rem;margin-top:20px}.hero .btn{margin-top:24px}.hero-figure img{aspect-ratio:4/3}.about{padding:60px 0}.about-inner,.story{grid-template-columns:1fr;gap:25px}.story{padding:64px 0}.story-image{grid-row:2}.foot{align-items:flex-start;flex-direction:column;gap:12px}}
     @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
@@ -82,6 +82,7 @@
     <span>© 2026 Rapunzel · Berlin</span>
     <small>Tito is an illustrated fictional character.</small>
     <a href="/best-teddy-bear-in-berlin/">Tito's story</a>
+    <a href="https://github.com/strix-og/strix-og.github.io">GitHub project</a>
   </footer>
   <script>
     const menu=document.querySelector('.menu'),nav=document.querySelector('.navlinks');
